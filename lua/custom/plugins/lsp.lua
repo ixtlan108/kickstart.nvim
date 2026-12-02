@@ -11,6 +11,11 @@ return {
         rust_analyzer = {},
         -- Add any other server by name
         purescriptlsp = {},
+        hls = {
+          init_options = {
+            sessionLoading = 'singleComponent',
+          },
+        },
       },
     },
   },
