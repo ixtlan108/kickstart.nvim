@@ -102,6 +102,18 @@ vim.g.netrw_browse_split = 3
 -- Set to true if you have a Nerd Font installed and selected in the terminal
 vim.g.have_nerd_font = false
 
+vim.g.haskell_tools = {
+  hls = {
+    capabilities = {
+      textDocument = {
+        codeLens = {
+          { dynamicRegistration = false, codeLensWorkspace = false },
+        },
+      },
+    },
+  },
+}
+
 -- [[ Setting options ]]
 -- See `:help vim.opt`
 -- NOTE: You can change these options as you wish!
